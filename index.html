@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GreenWest.Energy</title>
+<meta name="description" content="GreenWest.Energy develops energy projects across Ukraine with Ukrainian developers and prepares them for financing by European investors, IFIs and energy companies.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://greenwest.energy/">
+<meta property="og:title" content="GreenWest.Energy">
+<meta property="og:description" content="GreenWest.Energy develops energy projects across Ukraine with Ukrainian developers and prepares them for financing by European investors, IFIs and energy companies.">
+<meta property="og:image" content="https://greenwest.energy/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="fonts.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0E1F33;--green:#1E7B63;--mint:#6ECBB0;--bg:light-dark(#FAFAF7,#0b1726);--ink:light-dark(#0E1F33,#eef1f4);--mute:light-dark(#4F5B6B,#a9b4c2);--panel:light-dark(#EEF2F4,#12233a);--line:light-dark(#D6DCE2,#243650);--acc:light-dark(#1E7B63,#6ECBB0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+h1,h2{font-family:'Source Serif 4',Georgia,serif;font-weight:400;letter-spacing:-.005em}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:0 0 20px;max-width:15em}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;margin:0 0 16px;max-width:20em}
+h3{font-size:18px;font-weight:600;margin:0 0 8px}
+p{margin:0 0 14px;max-width:42em}
+.intro{font-size:18px;color:var(--mute)}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#FAFAF7;padding:12px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap}
+.logo{margin-right:auto;display:flex;align-items:center}
+.logo img{height:32px;width:auto;display:block}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.85;padding:6px 0}nav a:hover{opacity:1}
+.lang{display:flex;gap:2px;border:1px solid rgba(250,250,247,.3);border-radius:4px;padding:2px}
+.lang button{font:600 14px Inter,sans-serif;color:#FAFAF7;background:none;border:0;border-radius:3px;min-width:44px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#FAFAF7;color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+@media(max-width:860px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{flex:none}}
+.hero{position:relative;color:#FAFAF7;background:var(--navy) var(--heroimg,none) center 60%/cover;min-height:min(72vh,640px);display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,31,51,.92) 0%,rgba(14,31,51,.7) 45%,rgba(14,31,51,.15) 100%)}
+.hero .wrap{position:relative;width:100%}
+.desc{font-size:14px;color:var(--mint);margin:0 0 18px}
+.lead{font-size:19px;max-width:32em;opacity:.95;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:4px;font-weight:600;text-decoration:none;background:var(--green);color:#fff}
+.btn.ghost{background:transparent;border:1px solid rgba(250,250,247,.7)}
+.facts{background:var(--navy);color:#FAFAF7;padding-block:clamp(32px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.facts .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
+.facts b{display:block;font:400 clamp(34px,4.4vw,52px)/1 'Source Serif 4',serif;color:var(--mint);margin-bottom:8px}
+.facts span{font-size:15px;opacity:.9;display:block;max-width:26em}
+.facts small{grid-column:1/-1;font-size:13px;opacity:.65}
+@media(max-width:640px){.facts .wrap{grid-template-columns:minmax(0,1fr)}}
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--navy)}
+:root[data-theme=dark] .steps{border-color:var(--mint)}
+.steps li{padding:20px 22px 0 0}
+.steps span{display:block;font:400 15px 'Source Serif 4',serif;color:var(--acc);margin-bottom:6px}
+.steps p{font-size:15px;color:var(--mute)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.std{display:grid;grid-template-columns:minmax(0,1fr);gap:0;background:var(--panel)}
+.std .ph{display:none}/* photo panel off until the photo is self-hosted */
+.std .tx{max-width:1200px;margin:0 auto;width:100%}
+.std .ph{background:#24425a center/cover;min-height:320px}
+.std .tx{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.pts{display:grid;gap:22px;margin-top:26px}
+.pts div{border-left:3px solid var(--green);padding-left:16px}
+.pts p{font-size:15px;color:var(--mute);margin:0}
+@media(max-width:860px){.std{grid-template-columns:minmax(0,1fr)}.std .ph{min-height:220px}}
+.tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.tech div{background:var(--bg);padding:22px}
+.tech p{font-size:15px;color:var(--mute);margin:0}
+@media(max-width:860px){.tech{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.tech{grid-template-columns:minmax(0,1fr)}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.two>div{display:flex;flex-direction:column;align-items:flex-start}
+.two ul{padding:0;margin:4px 0 24px;list-style:none}
+.two li{padding:9px 0;border-bottom:1px solid var(--line)}
+.two .btn{margin-top:auto}
+.inv{border-left:1px solid var(--line);padding-left:clamp(0px,4vw,56px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.inv{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:36px}}
+.contact{background:var(--navy);color:#FAFAF7}
+.contact a.mail{font:400 clamp(26px,4vw,40px)/1.2 'Source Serif 4',serif;color:var(--mint);text-decoration:none;overflow-wrap:anywhere}
+footer{background:#081421;color:#c3ccd6;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer p{margin:0}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<a class="logo" href="#top" aria-label="GreenWest.Energy"><img src="logo/greenwest-energy-logo-reversed.svg" alt="GreenWest.Energy"></a>
+<nav aria-label="Main">
+<a href="#approach" data-i="n1">Approach</a><a href="#standards" data-i="n2">Standards</a><a href="#technologies" data-i="n3">Technologies</a><a href="#developers" data-i="n4">Developers</a><a href="#investors" data-i="n5">Investors</a><a href="#team" data-i="n6">Team</a><a href="#contact" data-i="n7">Contact</a>
+</nav>
+<div class="lang" role="group" aria-label="Language"><button id="l-en" data-l="en" aria-pressed="true">EN</button><button id="l-de" data-l="de" aria-pressed="false">DE</button><button id="l-uk" data-l="uk" aria-pressed="false">UK</button></div>
+</div></header>
+
+<section class="hero band" id="top"><div class="wrap">
+<p class="desc" data-i="desc">Energy project developer · Ukraine</p>
+<h1 data-i="h1">Ukrainian energy projects, developed to European standards.</h1>
+<p class="lead" data-i="lead">We work with Ukrainian developers on wind, solar, storage, grid and hydrogen projects across the country, and prepare each project for financing by European investors, IFIs and energy companies.</p>
+<div class="btns"><a class="btn" href="#developers" data-i="b1">For developers</a><a class="btn ghost" href="#investors" data-i="b2">For investors</a></div>
+</div></section>
+
+<section class="facts"><div class="wrap">
+<div><b data-i="f1n">USD 90.6bn</b><span data-i="f1t">needed to restore and modernise Ukraine's energy sector over the next ten years</span></div>
+<div><b data-i="f2n">about 41 GW</b><span data-i="f2t">of solar, wind and storage to add by 2030 under Ukraine's energy and climate plan</span></div>
+<small data-i="fsrc">Sources: RDNA5, Government of Ukraine, World Bank, EU and UN (Feb 2026); IEA (2024).</small>
+</div></section>
+
+<section class="band" id="approach"><div class="wrap">
+<h2 data-i="ah">Four steps from project to financing</h2>
+<p class="intro" data-i="ap">The developer brings the project and stays in it. We bring what European money asks for.</p>
+<ol class="steps">
+<li><span>1</span><h3 data-i="s1h">Partner</h3><p data-i="s1t">Ukrainian developers bring their projects at any stage. We agree the work and the roles together.</p></li>
+<li><span>2</span><h3 data-i="s2h">Prepare</h3><p data-i="s2t">Engineering, permits, grid connection, environmental and social studies, to EU and IFI rules.</p></li>
+<li><span>3</span><h3 data-i="s3h">Finance</h3><p data-i="s3t">Grants, IFI financing, European investors and energy companies, brought to the table early.</p></li>
+<li><span>4</span><h3 data-i="s4h">Investment decision</h3><p data-i="s4t">The project is ready to be financed and built, with the developer still at the table.</p></li>
+</ol>
+</div></section>
+
+<section class="std" id="standards">
+<div class="ph" role="img" aria-label="Power lines across a field in Ukraine"></div>
+<div class="tx">
+<h2 data-i="sth">European rules, and someone who checks</h2>
+<p class="intro" data-i="stp">Investors in Ukraine ask one question first: where does the money go? Our answer is built into how we work.</p>
+<div class="pts">
+<div><h3 data-i="c1h">European standards</h3><p data-i="c1t">Every project is prepared to the rules of the EU and the international finance institutions: procurement, environmental and social standards, governance and reporting.</p></div>
+<div><h3 data-i="c2h">Control of the money</h3><p data-i="c2t">Our study work has been selected for funding by the German federal government. Under German grant rules, every cost item is reviewed before approval, money is called only as needed, and its use is reported and can be audited.</p></div>
+<div><h3 data-i="c3h">Transparency</h3><p data-i="c3t">Who we are, where the money goes and who checks it: said plainly, in three languages.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="technologies"><div class="wrap">
+<h2 data-i="th">Every technology Ukraine needs</h2>
+<p class="intro" data-i="tp">Projects anywhere in Ukraine. Each technology carries the same weight.</p>
+<div class="tech">
+<div><h3 data-i="t1h">Wind</h3><p data-i="t1t">Onshore wind farms, from site to investment decision.</p></div>
+<div><h3 data-i="t2h">Solar</h3><p data-i="t2t">Ground-mounted solar, alone or with storage.</p></div>
+<div><h3 data-i="t3h">Battery storage</h3><p data-i="t3t">Storage that balances wind and solar and steadies the grid.</p></div>
+<div><h3 data-i="t4h">Grid connection</h3><p data-i="t4t">Connections and substations that bring new capacity onto the grid.</p></div>
+<div><h3 data-i="t5h">Hydrogen and power-to-X</h3><p data-i="t5t">Green hydrogen and its derivatives for export to Europe.</p></div>
+<div><h3 data-i="t6h">Studies for every project</h3><p data-i="t6t">Import and export, RFNBO rules, lifecycle management: work every IFI-financed project needs.</p></div>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+<div id="developers">
+<h2 data-i="dh">You have a project. We help make it financeable.</h2>
+<p data-i="dp">You know your site, your land and your region. European lenders and investors ask for more: studies, permits and documents to their standards. We do that work with you, and you stay in your project.</p>
+<ul><li data-i="d1">Engineering and permits</li><li data-i="d2">Studies to IFI standards</li><li data-i="d3">Grants and financing</li><li data-i="d4">Investors and partners in Europe</li></ul>
+<a class="btn" href="mailto:info@greenwest.energy?subject=Project" data-i="db">Talk to us about your project</a>
+</div>
+<div class="inv" id="investors">
+<h2 data-i="ih">Projects you can check.</h2>
+<p data-i="ip">For investors, IFIs and energy companies, Ukraine is a market of real need and real risk. We prepare each project so that you can see what you are financing: full documentation, European standards, clear governance and a partner on the ground who answers for it.</p>
+<p data-i="ip2">We work with developers across Ukraine. Project details are shared under a non-disclosure agreement.</p>
+<a class="btn" href="mailto:info@greenwest.energy?subject=Project%20overview" data-i="ib">Ask for our project overview</a>
+</div>
+</div></section>
+
+<section class="band" id="team"><div class="wrap">
+<h2 data-i="tmh">The team</h2>
+<p class="intro" data-i="tmp">A small European team with decades in energy and infrastructure.</p>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+<h2 data-i="cth">Talk to us</h2>
+<p data-i="ctp">Write to us in English, German or Ukrainian.</p>
+<a class="mail" href="mailto:info@greenwest.energy">info@greenwest.energy</a>
+</div></section>
+
+<footer><div class="wrap">
+<p><b data-i="imp">Imprint</b> · GreenWest.Energy B.V. <span data-i="reg">(registered as Hydrogen Partners Devco B.V. until the name change)</span> · Hellingkade 248, 2583 WC <span data-i="city">The Hague, Netherlands</span> · <span data-i="seat">statutory seat Amsterdam</span> · KvK 98947389</p>
+<p><span data-i="ck">This site sets no cookies.</span> </p>
+</div></footer>
+
+<script>
+{
+const T={
+de:{n1:"Vorgehen",n2:"Standards",n3:"Technologien",n4:"Entwickler",n5:"Investoren",n6:"Team",n7:"Kontakt",
+desc:"Entwickler von Energieprojekten · Ukraine",
+h1:"Ukrainische Energieprojekte, entwickelt nach europäischen Standards.",
+lead:"Wir arbeiten mit ukrainischen Entwicklern an Wind-, Solar-, Speicher-, Netz- und Wasserstoffprojekten im ganzen Land und bereiten jedes Projekt auf die Finanzierung durch europäische Investoren, internationale Finanzinstitutionen und Energieunternehmen vor.",
+b1:"Für Entwickler",b2:"Für Investoren",
+f1n:"USD 90,6 Mrd.",f1t:"braucht die Ukraine, um ihren Energiesektor in den nächsten zehn Jahren wiederherzustellen und zu modernisieren",
+f2n:"rund 41 GW",f2t:"Solar, Wind und Speicher sollen bis 2030 nach dem Energie- und Klimaplan der Ukraine dazukommen",
+fsrc:"Quellen: RDNA5, Regierung der Ukraine, Weltbank, EU und UN (Feb. 2026); IEA (2024).",
+ah:"Vier Schritte vom Projekt zur Finanzierung",ap:"Der Entwickler bringt das Projekt ein und bleibt dabei. Wir bringen ein, was europäisches Kapital verlangt.",
+s1h:"Partnerschaft",s1t:"Ukrainische Entwickler bringen ihre Projekte in jeder Phase ein. Arbeit und Rollen legen wir gemeinsam fest.",
+s2h:"Vorbereitung",s2t:"Engineering, Genehmigungen, Netzanschluss, Umwelt- und Sozialstudien nach den Regeln der EU und der internationalen Finanzinstitutionen.",
+s3h:"Finanzierung",s3t:"Fördermittel, Finanzierung durch internationale Finanzinstitutionen, europäische Investoren und Energieunternehmen, früh an den Tisch geholt.",
+s4h:"Investitionsentscheidung",s4t:"Das Projekt ist bereit für Finanzierung und Bau, der Entwickler sitzt weiter mit am Tisch.",
+sth:"Europäische Regeln, und jemand, der prüft",stp:"Wer in der Ukraine investiert, fragt zuerst: Wohin fliesst das Geld? Unsere Antwort steckt in unserer Arbeitsweise.",
+c1h:"Europäische Standards",c1t:"Jedes Projekt wird nach den Regeln der EU und der internationalen Finanzinstitutionen vorbereitet: Beschaffung, Umwelt- und Sozialstandards, Governance und Berichterstattung.",
+c2h:"Kontrolle der Mittel",c2t:"Unsere Studienarbeit ist für eine Förderung durch die deutsche Bundesregierung ausgewählt. Nach deutschem Zuwendungsrecht wird jede Kostenposition vor der Bewilligung geprüft, Geld wird nur nach Bedarf abgerufen, und seine Verwendung wird nachgewiesen und kann geprüft werden.",
+c3h:"Transparenz",c3t:"Wer wir sind, wohin das Geld fliesst und wer es prüft: klar gesagt, in drei Sprachen.",
+th:"Jede Technologie, die die Ukraine braucht",tp:"Projekte überall in der Ukraine. Jede Technologie hat das gleiche Gewicht.",
+t1h:"Wind",t1t:"Windparks an Land, vom Standort bis zur Investitionsentscheidung.",
+t2h:"Solar",t2t:"Freiflächen-Solaranlagen, allein oder mit Speicher.",
+t3h:"Batteriespeicher",t3t:"Speicher, die Wind und Sonne ausgleichen und das Netz stabilisieren.",
+t4h:"Netzanschluss",t4t:"Anschlüsse und Umspannwerke, die neue Leistung ins Netz bringen.",
+t5h:"Wasserstoff und Power-to-X",t5t:"Grüner Wasserstoff und seine Derivate für den Export nach Europa.",
+t6h:"Studien für jedes Projekt",t6t:"Import und Export, RFNBO-Regeln, Lebenszyklusmanagement: Arbeit, die jedes von internationalen Finanzinstitutionen finanzierte Projekt braucht.",
+dh:"Sie haben ein Projekt. Wir helfen, es finanzierbar zu machen.",dp:"Sie kennen Ihren Standort, Ihr Land und Ihre Region. Europäische Geldgeber und Investoren verlangen mehr: Studien, Genehmigungen und Unterlagen nach ihren Standards. Diese Arbeit machen wir mit Ihnen, und Sie bleiben in Ihrem Projekt.",
+d1:"Engineering und Genehmigungen",d2:"Studien nach den Standards internationaler Finanzinstitutionen",d3:"Fördermittel und Finanzierung",d4:"Investoren und Partner in Europa",db:"Sprechen Sie mit uns über Ihr Projekt",
+ih:"Projekte, die Sie prüfen können.",ip:"Für Investoren, internationale Finanzinstitutionen und Energieunternehmen ist die Ukraine ein Markt mit echtem Bedarf und echtem Risiko. Wir bereiten jedes Projekt so vor, dass Sie sehen, was Sie finanzieren: vollständige Unterlagen, europäische Standards, klare Governance und einen Partner vor Ort, der dafür einsteht.",
+ip2:"Wir arbeiten mit Entwicklern in der ganzen Ukraine. Projektdetails teilen wir unter einer Vertraulichkeitsvereinbarung.",ib:"Projektübersicht anfragen",
+tmh:"Das Team",tmp:"Ein kleines europäisches Team mit Jahrzehnten Erfahrung in Energie und Infrastruktur.",
+
+cth:"Sprechen Sie mit uns",ctp:"Schreiben Sie uns auf Englisch, Deutsch oder Ukrainisch.",
+imp:"Impressum",city:"Den Haag, Niederlande",seat:"Sitz Amsterdam",reg:"(bis zur Namensänderung eingetragen als Hydrogen Partners Devco B.V.)",ck:"Diese Website setzt keine Cookies.",ph:"Fotos: Olena Bohovyk und Chris Weiher auf Unsplash."},
+uk:{n1:"Підхід",n2:"Стандарти",n3:"Технології",n4:"Девелоперам",n5:"Інвесторам",n6:"Команда",n7:"Контакти",
+desc:"Девелопер енергетичних проєктів · Україна",
+h1:"Українські енергетичні проєкти, розроблені за європейськими стандартами.",
+lead:"Ми працюємо з українськими девелоперами над проєктами вітрової та сонячної енергетики, накопичення енергії, мереж і водню по всій країні та готуємо кожен проєкт до фінансування європейськими інвесторами, міжнародними фінансовими інституціями та енергетичними компаніями.",
+b1:"Для девелоперів",b2:"Для інвесторів",
+f1n:"90,6 млрд дол. США",f1t:"потрібно Україні, щоб відновити й модернізувати енергетичний сектор протягом наступних десяти років",
+f2n:"близько 41 ГВт",f2t:"сонячної та вітрової генерації і накопичувачів треба додати до 2030 року за Національним планом з енергетики та клімату",
+fsrc:"Джерела: RDNA5, Уряд України, Світовий банк, ЄС і ООН (лютий 2026); МЕА (2024).",
+ah:"Чотири кроки від проєкту до фінансування",ap:"Девелопер приносить проєкт і залишається в ньому. Ми додаємо те, чого вимагає європейський капітал.",
+s1h:"Партнерство",s1t:"Українські девелопери приносять проєкти на будь-якій стадії. Роботу й ролі ми узгоджуємо разом.",
+s2h:"Підготовка",s2t:"Інженерія, дозволи, приєднання до мережі, екологічні та соціальні дослідження за правилами ЄС і міжнародних фінансових інституцій.",
+s3h:"Фінансування",s3t:"Гранти, кошти міжнародних фінансових інституцій, європейські інвестори та енергетичні компанії, залучені на ранньому етапі.",
+s4h:"Інвестиційне рішення",s4t:"Проєкт готовий до фінансування та будівництва, а девелопер і далі залишається партнером.",
+sth:"Європейські правила і незалежний контроль",stp:"Ті, хто інвестує в Україну, насамперед питають: куди йдуть гроші? Наша відповідь закладена в тому, як ми працюємо.",
+c1h:"Європейські стандарти",c1t:"Кожен проєкт готуємо за правилами ЄС і міжнародних фінансових інституцій: закупівлі, екологічні та соціальні стандарти, корпоративне управління та звітність.",
+c2h:"Контроль коштів",c2t:"Нашу роботу з досліджень відібрано для фінансування урядом Німеччини. За німецькими правилами надання грантів кожну статтю витрат перевіряють до затвердження, кошти отримують лише за потреби, а їх використання звітується і може бути перевірене.",
+c3h:"Прозорість",c3t:"Хто ми, куди йдуть гроші і хто це перевіряє: чітко, трьома мовами.",
+th:"Усі технології, потрібні Україні",tp:"Проєкти по всій Україні. Кожна технологія має однакову вагу.",
+t1h:"Вітер",t1t:"Наземні вітрові електростанції, від майданчика до інвестиційного рішення.",
+t2h:"Сонце",t2t:"Наземні сонячні електростанції, окремо або з накопичувачами.",
+t3h:"Накопичувачі енергії",t3t:"Накопичувачі, що балансують вітер і сонце та стабілізують мережу.",
+t4h:"Приєднання до мережі",t4t:"Приєднання та підстанції, що виводять нові потужності в мережу.",
+t5h:"Водень і Power-to-X",t5t:"Зелений водень і його похідні для експорту до Європи.",
+t6h:"Дослідження для кожного проєкту",t6t:"Імпорт і експорт, правила RFNBO, управління життєвим циклом: робота, потрібна кожному проєкту з фінансуванням МФІ.",
+dh:"У вас є проєкт. Ми допоможемо зробити його придатним для фінансування.",dp:"Ви знаєте свій майданчик, свою землю і свій регіон. Європейські кредитори та інвестори вимагають більшого: досліджень, дозволів і документів за їхніми стандартами. Ми робимо цю роботу разом із вами, і ви залишаєтеся у своєму проєкті.",
+d1:"Інженерія та дозволи",d2:"Дослідження за стандартами МФІ",d3:"Гранти та фінансування",d4:"Інвестори та партнери в Європі",db:"Розкажіть нам про свій проєкт",
+ih:"Проєкти, які можна перевірити.",ip:"Для інвесторів, МФІ та енергетичних компаній Україна є ринком реальної потреби і реального ризику. Ми готуємо кожен проєкт так, щоб ви бачили, що фінансуєте: повна документація, європейські стандарти, зрозуміле управління та партнер на місці, який за це відповідає.",
+ip2:"Ми працюємо з девелоперами по всій Україні. Деталі проєктів надаємо після підписання угоди про нерозголошення.",ib:"Запросити огляд проєктів",
+tmh:"Команда",tmp:"Невелика європейська команда з десятиліттями досвіду в енергетиці та інфраструктурі.",
+
+cth:"Зв'яжіться з нами",ctp:"Пишіть нам англійською, німецькою або українською.",
+imp:"Вихідні дані",city:"Гаага, Нідерланди",seat:"юридична адреса: Амстердам",reg:"(до зміни назви зареєстрована як Hydrogen Partners Devco B.V.)",ck:"Цей сайт не використовує файли cookie.",ph:"Фото: Olena Bohovyk і Chris Weiher на Unsplash."}};
+const els=[...document.querySelectorAll('[data-i]')];
+const en={};els.forEach(e=>en[e.dataset.i]=e.textContent);T.en=en;
+function set(l){const d=T[l]||en;els.forEach(e=>{const v=d[e.dataset.i];if(v!=null)e.textContent=v});document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('gw-lang',l)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+const L=['en','de','uk'];let s=null;const q=(new URLSearchParams(location.search).get('lang')||location.hash.slice(1)).toLowerCase();if(L.includes(q))s=q;if(!s){try{s=localStorage.getItem('gw-lang')}catch(e){}}if(!s){const n=(navigator.language||'en').slice(0,2).toLowerCase();s=n==='de'?'de':(n==='uk'||n==='ru')?'uk':'en'}
+if(s!=='en')set(s);
+}
+</script>
+</body>
+</html>
